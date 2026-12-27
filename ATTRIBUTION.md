@@ -2395,3 +2395,11 @@ The eight German rows use the wording suggested by the reporter in
 [PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance,
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
+
+## CADCraft, WordCraft and the shared catalog: Arabic wording review (2026-12-27)
+
+Claude Code (Opus 5.6) compared the 73 Arabic (`ar`) Drafts of CADCraft and WordCraft with the wording already in the
+catalogs and proposed changes to 15 of them, to CADCraft's `Specify base radius`, and to the shared `Hyphenation` row,
+whose text was damaged. Saleh Hassan Alnemari (@salehnemari-max), a native speaker, approved these changes, so the 15
+rows leave the Draft lists. The other 58 stay listed. Clean-room: no other product's localisation was consulted. The
+rows were not checked in the running apps.
